@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ec4899, #6366f1);
+}
+
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: rgba(0,0,0,0.8);
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background: #6366f1;
+}
+
+.content {
+    flex: 1;
+    background: #f8f9fa;
+    min-height: 100vh;
+    border-top-left-radius: 20px;
+}
+
+.topbar {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.dashboard-card {
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-bottom: 20px;
+}
